@@ -8,20 +8,21 @@
 ## Робоче середовище
 
 - ОС: Kali GNU/Linux Rolling у Oracle VirtualBox
-- Ansible Core: [ВЕРСІЯ]
-- Python: [ВЕРСІЯ]
-- Тип підключення: `local` (без SSH)
+- Ansible Core: 2.22.0
+- Python:  3.14.
+- Тип підключення: `local`
 - Контроль версій: Git, GitHub
 
-## Структура репозиторію
-
-- [ansible.cfg](ansible.cfg): параметри Ansible та підвищення привілеїв
-- [inventory.ini](inventory.ini): інвентар з localhost
-- [requirements.yml](requirements.yml): колекції `community.general`, `community.crypto`, `ansible.posix`
-- [local.yml](local.yml): головний playbook
-- [group_vars/local.yml](group_vars/local.yml): змінні
-- [templates/](templates/): шаблони Jinja2
-- [docs/](docs/): результати виконання
+## Завдання
+1. Встановлення Ansible та необхідних колекцій.
+2. Створення конфігураційних файлів та інвентаризації.
+3. Виконання ad-hoc команд.
+4. Створення та тестування першого playbook.
+5. Налаштування імені хоста, часового поясу та системної локалі.
+6. Оновлення системи, встановлення та видалення пакетів.
+7. Генерація SSH-ключа Ed25519 та налаштування SSH-конфігурації.
+8. Розгортання локального вебсервера Nginx.
+9. Перевірка ідемпотентності конфігурації.
 
 ## Хід роботи
 
