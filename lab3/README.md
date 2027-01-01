@@ -35,7 +35,6 @@
 
 Завдяки секретам дані для входу не зберігаються у відкритому вигляді в коді.
 
-![Секрети репозиторію](images/1-secrets.png)
 
 ### 3. Відправлення проєкту на GitHub
 
@@ -55,13 +54,11 @@ git push -u origin main
 
 Після `git push` на вкладці Actions перевірено виконання сценарію. Зелена позначка означає, що всі кроки завершилися успішно.
 
-![Успішний запуск GitHub Actions](images/2-actions.png)
 
 ### 5. Образ на Docker Hub
 
 Після завершення CI на Docker Hub з'явився репозиторій `lab3-python` з тегом `latest`.
 
-![Образ на Docker Hub](images/3-dockerhub.png)
 
 ### 6. Запуск контейнера
 
@@ -75,7 +72,6 @@ sudo docker run -p 5000:5000 DOCKER_LOGIN/lab3-python:latest
 
 Після запуску застосунок доступний за адресою http://localhost:5000.
 
-![Застосунок у браузері](images/4-browser.png)
 
 ## Результати
 
